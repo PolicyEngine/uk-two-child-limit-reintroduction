@@ -1,3 +1,5 @@
+'use client'
+
 import TwoChildLimitDashboard from './components/TwoChildLimitDashboard'
 import './App.css'
 
